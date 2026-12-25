@@ -30,3 +30,13 @@
     font-size: 12px;
     font-weight: bold;
 }
+.card h3 {
+    font-size: 11px;
+    margin: 5px;
+}
+
+.card p {
+    font-size: 9px;
+    color: gray;
+    margin: 3px;
+}
