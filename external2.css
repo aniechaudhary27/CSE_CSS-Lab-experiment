@@ -30,3 +30,18 @@ nav a {
     margin: 5px 2px;
     font-size: 12px;
     text-decoration: none;
+    }
+
+.menu a {
+    display: inline-block;
+    background-color: lightgreen;
+    padding: 5px;
+    margin: 2px;
+    font-size: 12px;
+    text-decoration: none;
+    float: left;
+}
+
+.clear {
+    clear: both;
+}
