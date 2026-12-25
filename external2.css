@@ -1,0 +1,17 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    border: 1px solid black;
+    padding: 4px;
+    width: 700px;
+    height: 110px;
+}
+
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
