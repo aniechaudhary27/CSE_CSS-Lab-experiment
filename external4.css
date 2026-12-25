@@ -20,3 +20,25 @@ h3 {
     text-align: center;
     box-shadow: 0 2px 5px lightgray;
 }
+
+.card h4 {
+    margin: 5px;
+}
+
+.card p {
+    font-size: 12px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+}
+/* Mobile */
+@media (max-width: 600px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
